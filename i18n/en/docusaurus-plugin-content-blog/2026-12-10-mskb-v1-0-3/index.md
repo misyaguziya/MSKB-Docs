@@ -3,7 +3,6 @@ title: MSKB v1.0.3
 description: A steadier pointer, an adjustable key activation depth, ▲ and ▼ moving between lines in multi-line drafts, and automatic detection of VRChat's OSC port.
 slug: mskb-v1-0-3
 date: 2026-12-10
-draft: true
 ---
 
 **MSKB v1.0.3** is out. The pointer is steadier when you aim at keys, and you can choose how far you pull the trigger to press a key. MSKB also finds VRChat's OSC port by itself.
