@@ -22,6 +22,7 @@ description: What to check when something doesn't work, and how to report a bug.
 
 - **First-time setup**: while the wrist button shows "Dictionary nn%", Japanese and Chinese keys can't be pressed. Wait until it finishes (see [first-time setup](./start/install.md#first-time-setup)).
 - **The pointer is off**: change the [pointer angle](./customize.md#pointer-angle).
+- **Keys go in with a light pull, or only with a deep one**: choose "Customize" under [Key activation depth](./customize.md#key-activation-depth) and set the activation point.
 - **The trigger doesn't work**: press "VR controls" → "Input diagnostics" in the PC settings window and follow what it shows. If you changed the button assignments, open SteamVR's screen from "MSKB button assignments" and apply MSKB's default bindings to restore them.
 - The keyboard can't be used while the SteamVR menu (dashboard) is open.
 
@@ -36,6 +37,7 @@ description: What to check when something doesn't work, and how to report a bug.
 - Check that the send target at the right of the text field shows the speech bubble.
 - While a VRChat text field is open, text goes into that field instead of the chatbox. Close it and send again.
 - If the wrist button shows "OSC Error", or the settings window shows "VRChat Error", check the address under "OSC" in the settings. Normally, `127.0.0.1` and `9000` work as they are.
+- With "Detect with OSCQuery" on (the default), MSKB finds the port of VRChat on the same PC. If VRChat isn't found, or more than one copy is running, the "OSC port" is used, so set it to the port the VRChat you want to send to listens on.
 
 ## Text doesn't go into VRChat's text field
 

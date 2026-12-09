@@ -59,4 +59,4 @@ The bottom of the PC settings window shows whether MSKB could send to VRChat.
 
 ## Sending the same message again
 
-Press ▲ to recall a message you sent before (see [Editing](./input/editing.md#recall)).
+In a single-line draft, press ▲ to recall a message you sent before (see [Editing](./input/editing.md#recall)).

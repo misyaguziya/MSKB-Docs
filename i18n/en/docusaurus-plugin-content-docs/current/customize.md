@@ -48,9 +48,17 @@ Change these under "VR controls" in the VR gear.
 Use this when the pointer doesn't match where you are pointing.
 In the VR gear, under "VR controls" → "Pointer angle (up)", press − and + to change it one degree at a time.
 
+## Key activation depth {#key-activation-depth}
+
+This sets how far you pull the trigger before a key is pressed. By default it is "Use SteamVR": a key is pressed where SteamVR counts the trigger as pulled.
+If keys go in with only a light pull, or only with a deep one, choose "Customize" under "VR controls" → "Key activation depth" and set the "Activation point" with the slider. Left is shallower, right is deeper.
+"Current pull" above the slider shows how far you are pulling the trigger right now, so you can set it while pulling.
+
+You can change it in the VR gear or in the PC settings window. Both change the same setting.
+
 ## Bringing back a lost keyboard
 
-- In VR: hold the wrist button.
+- In VR: hold the wrist button. It comes where you are looking, even when you are lying down and facing the ceiling.
 - From your PC: press "VR controls" → "Bring in front" in the settings window (start SteamVR and wear your headset first). The keyboard opens if it was closed and comes in front of you.
 
 ## Looks {#looks}

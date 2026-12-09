@@ -85,4 +85,4 @@ Press an image to enlarge it (on a phone, the full-size image opens in a new tab
 | ⑯ Space | Types a space. While typing Japanese it converts; in Chinese it picks the first candidate |
 | ⑰ Microphone | Starts and stops voice input (see [Voice input](../input/voice.md)) |
 | ⑱ ◀ ▶ | Moves the cursor. While converting, moves between the parts being converted |
-| ⑲ ▲ ▼ | Recalls messages you sent before |
+| ⑲ ▲ ▼ | Recalls messages you sent before. When your draft has line breaks, moves the cursor up or down a line (see [Editing](../input/editing.md#move-between-lines)) |

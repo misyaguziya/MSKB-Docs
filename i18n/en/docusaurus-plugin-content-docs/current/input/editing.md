@@ -47,9 +47,13 @@ Shift and Ctrl apply to the next key only when pressed once, and lock when press
 
 Press Shift, then ↵, to start a new line without sending.
 
+## Moving between lines {#move-between-lines}
+
+When your draft has line breaks, ▲ and ▼ move the cursor to the line above or below.
+
 ## Recalling sent messages {#recall}
 
-Press ▲ to bring a message you sent before back into the text field. Press again for older ones, and ▼ to go back to newer ones.
+In a single-line draft, press ▲ to bring a message you sent before back into the text field. Press again for older ones, and ▼ to go back to newer ones.
 Use it to send the same message again, or to fix a message slightly and send it again.
 
 ## Length

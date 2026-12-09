@@ -27,6 +27,7 @@ Change the language and the keyboard at startup (last / show / hide).
 | Show the button only when you look at your wrist / Hand for the wrist button / Put the button back on the wrist | The wrist button (see [Customizing](../customize.md#the-wrist-button)). Only in the VR gear |
 | Open with VRChat's text fields / Into VRChat's fields by | See [Sending](../send.md#vrchat-text-fields) |
 | Pointer angle (up) | − and + change it one degree at a time (see [Customizing](../customize.md#pointer-angle)). Only in the VR gear |
+| Key activation depth | Use SteamVR / Customize (see [Customizing](../customize.md#key-activation-depth)) |
 
 ## Input & sound
 

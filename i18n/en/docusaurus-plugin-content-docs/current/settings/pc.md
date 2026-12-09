@@ -48,6 +48,7 @@ MSKB never downloads or updates by itself. If you don't want the notice, turn of
 | Open with VRChat's text fields | Opens the keyboard together with VRChat's text fields | ○ |
 | Into VRChat's fields by | Pasting (clipboard) / Key input (see [Sending](../send.md#vrchat-text-fields)) | ○ |
 | Lost the keyboard? | "Bring in front" brings the keyboard in front of you | |
+| Key activation depth | Use SteamVR / Customize (see [Customizing](../customize.md#key-activation-depth)) | ○ |
 | MSKB button assignments | Opens SteamVR's button assignment screen | |
 | Input diagnostics | Checks whether MSKB can read your controller input (see the [FAQ](../faq.md#keys-dont-respond)) | |
 
@@ -88,6 +89,7 @@ The images are on [Customizing](../customize.md#looks).
 |---|---|---|
 | Show typing in VRChat | Shows a typing indicator in the chatbox while you type | ○ |
 | Chatbox notification sound | Plays VRChat's notification sound when you send | ○ |
+| Detect with OSCQuery | Finds the port VRChat on this PC listens on (on by default). If VRChat isn't found, or more than one copy is running, the "OSC port" below is used | |
 | OSC IP address / OSC port | Where MSKB sends to VRChat. You normally don't need to change these | |
 
 ## Troubleshooting
