@@ -9,6 +9,8 @@ date: 2026-12-10
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="Pointer stability, trigger depth, multiline navigation, and OSC port detection in MSKB v1.0.3" src="/MSKB-Docs/media/mskb-v1.0.3-update.mp4" />
+
 ## Improvements
 
 ### A steadier pointer

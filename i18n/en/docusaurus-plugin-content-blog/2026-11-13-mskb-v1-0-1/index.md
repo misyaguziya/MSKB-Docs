@@ -9,6 +9,8 @@ date: 2026-11-13
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="Key sound presets, Japanese conversion, and update notices in MSKB v1.0.1" src="/MSKB-Docs/media/mskb-v1.0.1-update.mp4" />
+
 ## New features
 
 ### Key sound presets

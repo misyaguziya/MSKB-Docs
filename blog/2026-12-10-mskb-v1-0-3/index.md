@@ -9,6 +9,8 @@ MSKB **v1.0.3** を公開しました。キーを指すときのポインター�
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="MSKB v1.0.3 のポインター、トリガーの反応位置、行移動、OSC ポート自動検出の紹介" src="/MSKB-Docs/media/mskb-v1.0.3-update.mp4" />
+
 ## 改善
 
 ### ポインターの揺れを抑えました

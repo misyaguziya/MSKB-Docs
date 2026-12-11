@@ -9,6 +9,8 @@ MSKB **v1.0.1** を公開しました。キーの音をプリセットで切り�
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="MSKB v1.0.1 のキー音プリセット、かな漢字変換、更新通知の紹介" src="/MSKB-Docs/media/mskb-v1.0.1-update.mp4" />
+
 ## 新しい機能
 
 ### キーの音のプリセット

@@ -9,6 +9,8 @@ date: 2026-11-22
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="Typing between keys, saving recent symbols, and checking for updates in MSKB v1.0.2" src="/MSKB-Docs/media/mskb-v1.0.2-update.mp4" />
+
 ## Improvements
 
 ### The gaps between keys can be pressed

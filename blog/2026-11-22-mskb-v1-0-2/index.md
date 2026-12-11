@@ -9,6 +9,8 @@ MSKB **v1.0.2** を公開しました。速く打っているときにキーの�
 
 <!-- truncate -->
 
+<video controls playsInline preload="metadata" width="960" height="540" style={{maxWidth: '100%', height: 'auto'}} aria-label="MSKB v1.0.2 のキーのすき間の入力判定、記号の履歴、更新設定の紹介" src="/MSKB-Docs/media/mskb-v1.0.2-update.mp4" />
+
 ## 改善
 
 ### キーのすき間も押せるように
